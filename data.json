@@ -1,0 +1,6 @@
+[
+{"id" : 1 , "action" : "POST", "year" : 2026, "price" : 999.99, "CPU_model" : "i11", "HD_size" : "2,5 TB", "test_type" : "positive"},
+{"id" : 21 , "action" : "PATCH", "year" : 2026, "price" : 999.99, "CPU_model" : "i11", "HD_size" : "2,5 TB", "test_type" : "positive"},
+{"id" : 41 , "action" : "GET", "year" : 2026, "price" : 999.99, "CPU_model" : "i11", "HD_size" : "2,5 TB", "test_type" : "positive"},
+{"id" : 61 , "action" : "FUCKDELETE", "year" : 2026, "price" : 999.99, "CPU_model" : "i11", "HD_size" : "2,5 TB", "test_type" : "positive"}
+]
